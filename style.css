@@ -1,0 +1,180 @@
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin: 15px 50px;
+}
+img{
+    width:100px;
+    height:50px;
+    border-radius:25px;
+}
+.links{
+    list-style-type: none;
+    padding:0px;
+    display: flex;
+    gap:20px;
+    align-items:center;
+}
+.btn{
+    background-color: black;
+    color:white;
+    padding: 10px;
+    border-radius: 10px 10px 0px 10px;
+}
+.menu{
+    display:none;
+} 
+
+.input-box {
+    position: relative;
+    width: 100%;
+    margin-bottom: 15px;
+}
+.input-box input {
+    width: 400px;
+    padding: 15px 15px 15px 45px; /* Left side 45px padding iccham icon ki place kosam */
+    border: 1px solid #d1d1d1;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+.location-icon {
+    position: absolute;
+    left: 15px;             /* Left nundi 15px dooram */
+    top: 50%;               /* Top nundi sagam (center) */
+    transform: translateY(-50%); /* Exact vertical center cheyadaniki */
+    color: #222;
+    font-size: 18px;
+}
+/* Direct 'img' tag badulu logo ki separate class ivvandi */
+.logo {
+    width: 100px;
+    height: 50px;
+    border-radius: 25px;
+}
+
+/* Parent container ki flex apply cheyadam valla pakka pakkana vasthayi */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 40px 50px;
+    gap: 40px;
+}
+
+.hero-left {
+    flex: 1;
+    max-width: 500px;
+}
+
+.hero-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+/* Right side image peddaga ravadaniki */
+.hero-img {
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    border-radius: 20px;
+}
+
+
+
+/* Tablet Screens (1024px kanna takkuva unte) */
+@media (max-width: 1024px) {
+    nav {
+        margin: 15px 30px;
+    }
+
+    .links {
+        gap: 15px;
+        font-size: 14px;
+    }
+
+    .hero {
+        margin: 30px;
+        gap: 30px;
+    }
+
+    .hero-left h1 {
+        font-size: 38px;
+    }
+}
+
+/* Mobile & Small Tablets (768px kanna takkuva unte) */
+@media (max-width: 768px) {
+    nav {
+        margin: 15px 20px;
+    }
+
+    /* Desktop links ni hide chesi, hamburger menu icon ni chupistundi */
+    .links {
+        display: none;
+    }
+
+    .menu {
+        display: block;
+    }
+
+    /* Hero section lo text pina, image kinda (one below another) vasthayi */
+    .hero {
+        flex-direction: column;
+        margin: 25px 20px;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .hero-left {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-left h1 {
+        font-size: 32px;
+    }
+
+    .hero-left p {
+        font-size: 16px;
+        margin-bottom: 20px;
+    }
+
+    .hero-img {
+        max-width: 400px;
+    }
+}
+
+/* Very Small Mobile Screens (480px kanna takkuva unte) */
+@media (max-width: 480px) {
+    .logo {
+        width: 85px;
+        height: 42px;
+    }
+
+    .hero-left h1 {
+        font-size: 26px;
+    }
+
+    .input-box input {
+        padding: 12px 12px 12px 40px;
+        font-size: 14px;
+    }
+
+    .location-icon {
+        left: 12px;
+        font-size: 16px;
+    }
+
+    .book-btn {
+        padding: 12px;
+        font-size: 16px;
+    }
+
+    .hero-img {
+        max-width: 100%;
+    }
+}
